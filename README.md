@@ -84,46 +84,38 @@ Mi objetivo es crecer hacia un perfil de **Cloud Engineer / AI Engineer**, combi
 
 ## Proyectos destacados
 
-### Data Pipeline con AWS
 
-<a href="https://github.com/ldordellygithub/data-pipelinetee">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ldordellygithub&repo=data-pipelinetee&theme=transparent&hide_border=true" alt="data-pipelinetee">
+### FX Forward QA Workbench
+
+<a href="https://github.com/ldordellygithub/FX_Forward_QAWorkbench">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ldordellygithub&repo=FX_Forward_QAWorkbench&theme=transparent&hide_border=true" alt="FX Forward QA Workbench">
 </a>
 
-Pipeline de datos automatizado que procesa un archivo CSV, filtra la información con `pandas` y sube el resultado a Amazon S3 mediante `boto3`.
+Plataforma interactiva de **Quality Assurance Financiero** para validar operaciones FX Forward, detectar discrepancias contractuales, calcular cashflows con precisión decimal y gestionar defectos con trazabilidad.
 
-**Tecnologías:** Python · pandas · boto3 · Docker · GitHub Actions · AWS S3
+**Tecnologías:** Python 3.11 · Streamlit · Pytest · Ruff · mypy · GitHub Actions · Clean Architecture.
 
-**Incluye:**
+**Capacidades principales:**
 
-- Ejecución automática mediante GitHub Actions
-- Configuración mediante variables de entorno
-- Manejo de errores con códigos de salida
-- Almacenamiento de logs y artefactos
-- Contenedor Docker reproducible
+- Validación de reglas contractuales FX Forward (`BR-01` a `BR-10`).
+- Cálculos financieros utilizando `Decimal`, sin errores de precisión por `float`.
+- Detección automática de discrepancias y clasificación PASS / FAIL / INVALID.
+- Gestión del ciclo de vida de defectos y retesting auditable.
+- Historial de ejecuciones y persistencia JSON con escritura atómica.
+- Arquitectura limpia, documentación técnica y desarrollo basado en especificaciones (SDD).
+
+**Calidad de ingeniería:**
+- 303 pruebas automatizadas aprobadas.
+- 98 % de cobertura de código.
+- 146/146 criterios de trazabilidad documentados.
+- Integración continua con GitHub Actions.
+
+🚀 **[Demo interactiva](https://fx-forward-demo-workbench.streamlit.app/)** · 📂 **[Código fuente](https://github.com/ldordellygithub/FX_Forward_QAWorkbench)** · 🏗️ **[Arquitectura](https://github.com/ldordellygithub/FX_Forward_QAWorkbench/tree/main/docs/architecture)**
+
+<sub>Prototipo técnico independiente que utiliza exclusivamente datos sintéticos. No tiene conexión con Murex MX.3 ni sistemas bancarios reales.</sub>
 
 ---
 
-### Nevada Energy
-
-<a href="https://github.com/ldordellygithub/NevadaEnergyapp">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ldordellygithub&repo=NevadaEnergyapp&theme=transparent&hide_border=true" alt="NevadaEnergyapp">
-</a>
-
-Plataforma de gestión de energía desarrollada en equipo. Mi responsabilidad principal estuvo enfocada en el módulo de seguridad y gestión de usuarios.
-
-**Tecnologías:** Java 17 · Spring Boot · Spring Security · OAuth2 · MySQL · MongoDB
-
-**Conceptos aplicados:**
-
-- Authorization Server
-- Resource Server
-- OAuth2 Client
-- Gestión de usuarios y sesiones
-- Recuperación de cuentas
-- Persistencia relacional y documental
-
----
 
 ### API REST con Node.js
 
