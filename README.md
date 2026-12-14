@@ -2,9 +2,14 @@
 
 # Luis Dordelly
 
-### Backend & Cloud Developer en formación
+### Cloud, Backend & QA Automation Engineer
 
-Construyo APIs, automatizaciones y soluciones cloud con Python, Java, Node.js y AWS.
+Construyo sistemas mantenibles, APIs, pruebas automatizadas y soluciones cloud con Python, FastAPI, Docker, Terraform y AWS.
+
+<p>
+  <img src="https://img.shields.io/badge/AWS_Certified-CLF--C02-FF9900?style=for-the-badge" alt="AWS Certified Cloud Practitioner">
+  <img src="https://img.shields.io/badge/AWS_Certified-AIF--C01-232F3E?style=for-the-badge" alt="AWS Certified AI Practitioner">
+</p>
 
 <p>
   <a href="https://github.com/ldordellygithub">
@@ -13,10 +18,13 @@ Construyo APIs, automatizaciones y soluciones cloud con Python, Java, Node.js y 
   <a href="https://github.com/ldordellygithub?tab=repositories">
     <img src="https://img.shields.io/badge/Repositories-View-181717?style=for-the-badge&logo=github" alt="Repositories">
   </a>
+  <a href="https://fx-forward-demo-workbench.streamlit.app/">
+    <img src="https://img.shields.io/badge/Live_Demo-FX_Forward_QA-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Demo">
+  </a>
   <img src="https://komarev.com/ghpvc/?username=ldordellygithub&style=for-the-badge&color=0e75b6" alt="Profile views">
 </p>
 
-📍 Medellín, Colombia · Disponible para oportunidades backend y cloud
+📍 Medellín, Colombia · Disponible para oportunidades Cloud, Backend y QA Automation
 
 </div>
 
@@ -24,17 +32,16 @@ Construyo APIs, automatizaciones y soluciones cloud con Python, Java, Node.js y 
 
 ## Sobre mí
 
-Soy desarrollador backend en formación, enfocado en construir servicios mantenibles, automatizaciones y soluciones preparadas para ejecutarse en la nube.
+Ingeniero enfocado en **desarrollo Backend, arquitectura Cloud y aseguramiento de calidad automatizado (QA)**, aplicando Clean Architecture, documentación técnica (ADRs y diagramas) y código verificable en producción.
 
-Aprendo construyendo proyectos reales, documentando las decisiones técnicas y mejorando progresivamente la calidad del código.
+Actualmente trabajo en cuatro áreas principales:
 
-Actualmente trabajo en tres áreas principales:
+- **Backend & Arquitectura:** APIs REST y servicios mantenibles con Python, FastAPI, Node.js, Spring Boot, PostgreSQL y Clean Architecture.
+- **QA & Testing Automation:** pruebas automatizadas con Pytest y Streamlit AppTest, validación de reglas financieras, trazabilidad de requisitos y pipelines CI/CD.
+- **Cloud & DevOps:** AWS (**CLF-C02** · **AIF-C01** · preparando **SAA-C03**), GCP, Docker, Terraform y GitHub Actions.
+- **Data & AI Engineering:** procesamiento estructurado con Python/SQL y automatización aplicada con IA.
 
-- **Backend:** APIs REST con Node.js, Express, Flask y Spring Boot.
-- **Cloud & DevOps:** AWS, Docker, GitHub Actions y automatización de despliegues.
-- **Data & Automation:** procesamiento de datos con Python, pandas y servicios de almacenamiento cloud.
-
-Mi objetivo es crecer hacia un perfil de **Cloud Engineer / AI Engineer**, combinando desarrollo backend, arquitectura cloud, datos e inteligencia artificial.
+🎯 **Objetivo:** Consolidarme como **Senior Cloud & AI Engineer / Architect**, combinando ingeniería de software limpia, calidad automatizada y arquitecturas cloud escalables.
 
 ---
 
@@ -44,39 +51,30 @@ Mi objetivo es crecer hacia un perfil de **Cloud Engineer / AI Engineer**, combi
 
 ### Languages
 
-<a href="https://www.python.org/">
-  <img src="https://skillicons.dev/icons?i=python" alt="Python">
-</a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
-  <img src="https://skillicons.dev/icons?i=javascript" alt="JavaScript">
-</a>
-<a href="https://www.java.com/">
-  <img src="https://skillicons.dev/icons?i=java" alt="Java">
-</a>
+<img src="https://skillicons.dev/icons?i=python,ts,js,java,go,bash" alt="Python, TypeScript, JavaScript, Java, Go and Bash" />
 
 ### Backend & APIs
 
-<a href="https://nodejs.org/">
-  <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Node.js and Express">
-</a>
-<a href="https://flask.palletsprojects.com/">
-  <img src="https://skillicons.dev/icons?i=flask" alt="Flask">
-</a>
-<a href="https://spring.io/projects/spring-boot">
-  <img src="https://skillicons.dev/icons?i=spring" alt="Spring Boot">
-</a>
+<img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,flask,spring" alt="FastAPI, Node.js, Express, Flask and Spring Boot" />
 
-### Cloud, DevOps & Tools
+### Cloud, DevOps & IaC
 
-<a href="https://aws.amazon.com/">
-  <img src="https://skillicons.dev/icons?i=aws,docker,githubactions,git,terraform,kubernetes" alt="Cloud and DevOps technologies">
-</a>
+<img src="https://skillicons.dev/icons?i=aws,gcp,docker,kubernetes,terraform,githubactions,linux,git" alt="AWS, GCP, Docker, Kubernetes, Terraform, GitHub Actions, Linux and Git" />
 
-### Databases & Frontend
+### Databases 
 
-<a href="https://www.mongodb.com/">
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase,react,html,css" alt="Databases and frontend technologies">
-</a>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,firebase" alt="PostgreSQL, MySQL, MongoDB, Firebase," />
+
+### QA Automation, Testing & Architecture
+
+<p>
+  <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="Pytest" />
+  <img src="https://img.shields.io/badge/Streamlit_AppTest-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit AppTest" />
+  <img src="https://img.shields.io/badge/Ruff-261230?style=for-the-badge&logo=ruff&logoColor=D7FF64" alt="Ruff" />
+  <img src="https://img.shields.io/badge/Mypy-2A6DB2?style=for-the-badge&logo=python&logoColor=white" alt="Mypy" />
+  <img src="https://img.shields.io/badge/Clean_Architecture-0F172A?style=for-the-badge" alt="Clean Architecture" />
+  <img src="https://img.shields.io/badge/Gitleaks_Security-16A34A?style=for-the-badge" alt="Gitleaks Security" />
+</p>
 
 </div>
 
