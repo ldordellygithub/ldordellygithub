@@ -110,46 +110,6 @@ Plataforma interactiva de **Quality Assurance Financiero** para validar operacio
 
 🚀 **[Demo interactiva](https://fx-forward-demo-workbench.streamlit.app/)** · 📂 **[Código fuente](https://github.com/ldordellygithub/FX_Forward_QAWorkbench)** · 🏗️ **[Arquitectura](https://github.com/ldordellygithub/FX_Forward_QAWorkbench/tree/main/docs/architecture)**
 
-<sub>Prototipo técnico independiente que utiliza exclusivamente datos sintéticos. No tiene conexión con Murex MX.3 ni sistemas bancarios reales.</sub>
-
----
-
-
-### API REST con Node.js
-
-<a href="https://github.com/ldordellygithub/ApiNevada_hom">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ldordellygithub&repo=ApiNevada_hom&theme=transparent&hide_border=true" alt="ApiNevada_hom">
-</a>
-
-API REST organizada por capas utilizando `routes`, `controllers`, `services` y `models`.
-
-**Tecnologías:** Node.js · Express · MongoDB · Mongoose · Docker
-
-**Incluye:**
-
-- Middleware global de errores
-- Validación de entradas
-- Separación por responsabilidades
-- Configuración preparada para seguridad y observabilidad
-- Estructura inicial de pruebas
-
----
-
-## En desarrollo
-
-- AWS Solutions Architect – Associate
-- Infrastructure as Code con Terraform
-- Kubernetes y container orchestration
-- APIs tipadas con FastAPI
-- Automated testing en pipelines CI/CD
-- Observabilidad y logging
-- Arquitectura de sistemas distribuidos
-- Fundamentos de Data Engineering e AI
-
----
-
----
-
 ---
 
 ## Mi forma de trabajar
